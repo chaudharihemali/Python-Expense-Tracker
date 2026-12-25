@@ -1,0 +1,25 @@
+
+# Python Expense Tracker
+
+A simple expense tracking program developed using Python.
+
+## Features
+- Add expenses
+- View expenses
+- Calculate total expenses
+- Count number of expenses
+- Exit the program
+
+## Concepts Used
+- Python Lists
+- Functions
+- While Loop
+- If-Else Statements
+- append()
+- sum()
+
+## How to Run
+
+Run the following command:
+
+python expensetracker.py
